@@ -1,0 +1,22 @@
+# Credentials – never commit
+**/google-services.json
+*.keystore
+*.jks
+local.properties
+
+# Arduino / PlatformIO build output
+build/
+.pio/
+
+# Android Studio / Gradle
+.gradle/
+.idea/
+*.iml
+captures/
+app/build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.apk

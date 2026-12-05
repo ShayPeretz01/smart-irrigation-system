@@ -1,0 +1,34 @@
+{
+  "App_variables": {
+    "PlantA": { "Ground_humidity_selection": "75" },
+    "PlantB": { "Ground_humidity_selection": "50" },
+    "PlantC": { "Ground_humidity_selection": "62" }
+  },
+  "Irrigation_commands": "7",
+  "PlantA": {
+    "Air_Humidity": 50,
+    "Ground_Humidity": 110,
+    "IR": 250,
+    "Temperature": 23,
+    "UV": 0,
+    "Visible_Light": 260
+  },
+  "PlantB": {
+    "Air_Humidity": 70.3,
+    "Ground_Humidity": 114,
+    "IR": 255,
+    "Temperature": 22,
+    "UV": 0,
+    "Visible_Light": 271
+  },
+  "PlantC": {
+    "Air_Humidity": 68.5,
+    "Ground_Humidity": 113,
+    "IR": 260,
+    "Temperature": 15.8,
+    "UV": 0,
+    "Visible_Light": 261
+  },
+  "active_plant_by_calculations": "7",
+  "physical_connections": "7"
+}
